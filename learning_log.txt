@@ -1,0 +1,7 @@
+This is my learning log. I am learning to become an FDE. My learning plan has me using the odin project as part of my foundation
+my learning log wants me to create my own learning log repo
+odin project had me make this repo
+i'm just going to make a txt file in this repo and use it, instead of a seperate repo for learning
+I want to commit to at least 10 hours per week of learning to become an FDE
+I just had a baby, so I'd like to find a higher paying job in software. 
+also, if you're reading this on github then I have succeded in pushing this file from my terminal
